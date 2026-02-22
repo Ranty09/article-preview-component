@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root{
+  --Very-Dark-Grayish-Blue: hsl(217, 19%, 35%);
+  --Desaturated-Dark-Blue: hsl(214, 17%, 51%);
+  --Grayish-Blue: hsl(212, 23%, 69%);
+  --Light-Grayish-Blue: hsl(210, 46%, 95%)
+}
+.attribution { 
+  font-size: 12px; 
+  text-align: center; }
+.attribution a { 
+  color: hsl(228, 45%, 44%); 
+}
+body{
+  background-color: var(--Light-Grayish-Blue);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+main{
+  width: 350px;
+  font-family: 'Manrope', sans-serif;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 5px 5px 55px var(--Desaturated-Dark-Blue);
+  margin-bottom: 25px;
+}
+.drawer-image{
+  height: 35vh;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px 10px 0 0;
+}
+.content{
+  padding: 2.5rem 2rem 2.5rem 2rem;
+  background-color: white;
+}
+.content h1{
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: var(--Very-Dark-Grayish-Blue);
+}
+.content p{
+  font-size: 0.8rem;
+  line-height: 1.2rem;
+  color: var(--Desaturated-Dark-Blue);
+}
+.profile{
+  display: flex;
+  justify-content:space-between;
+  padding: 0 2.5rem 1rem 2rem ;
+  align-items: center;
+  position: relative;
+  
+}
+.description{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.description img{
+  width: 45px;
+  border-radius: 50px;
+}
+.identity h2{
+  font-size: 0.9rem;
+  color: var(--Very-Dark-Grayish-Blue);
+}
+.identity p{
+  font-size: 0.75rem;
+  color: var(--Desaturated-Dark-Blue);
+}
+.share-box,
+.social-share-box{
+  background-color: var(--Light-Grayish-Blue);
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  
+}
+.share-box img{
+  width: 17px;
+}
+.share-box:hover,
+.social-share-box
+{
+  cursor: pointer;
+}
+.socials-box{
+  position: absolute;
+  background-color: var(--Very-Dark-Grayish-Blue);
+  display: flex;
+ justify-content: space-between;
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  height: 75px;
+  align-items: center;
+  padding: 0 2.5rem 0 2.5rem;
+  border-radius: 0 0 10px 10px;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.social-icon{
+  color: white;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+}
+.socials-box ul{
+  display: flex;
+  
+}
+.socials-box ul li{
+  list-style: none;
+  margin-left: 15px;
+  display: flex;
+  align-items: center; 
+}
+.socials-box.opened {
+  visibility: visible;
+  opacity: 1;
+}
+
+@media screen and (min-width: 768px) {
+  
+  main{
+  width: 700px;
+  height: 40vh;
+  font-family: 'Manrope', sans-serif;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 5px 5px 55px var(--Desaturated-Dark-Blue);
+  margin-bottom: 25px;
+  display: flex;
+  position: relative;
+}
+.drawer-image{
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px 0 0 10px ;
+}
+.content{
+  padding: 1.2rem 2rem 1rem 2rem;
+  background-color: white;
+  border-radius: 0 10px 0 0;
+  
+}
+.socials-box{
+  position: absolute;
+  background-color: var(--Very-Dark-Grayish-Blue);
+  display: flex;
+  width: 70%;
+  left: 200px;
+  bottom: 80px;
+  height: 55px;
+  align-items: center;
+  padding: 0 2.5rem 0 2.5rem;
+  border-radius: 10px ;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.social-share-box{
+  position: relative;
+  display: none;
+}
+.social-icon{
+  color: white;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  width: 85%;
+  position: absolute;
+  justify-content: space-evenly;
+  left: 0;
+}
+.socials-box::after {
+  content: "";
+  position: absolute;
+  border-width: 10px;
+  border-style: solid;
+  border-color: var(--Very-Dark-Grayish-Blue) transparent transparent transparent;
+  top: 100%; 
+  left: 48%;
+  transform: translateX(-50%);
+}
+.socials-box.opened {
+  visibility: visible;
+  opacity: 1;
+}
+}
